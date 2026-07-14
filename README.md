@@ -28,6 +28,18 @@ cd /path/to/als-project-inspector
 python3 -m pip install -e .
 ```
 
+
+## Try The Included Example
+
+You can try this Ableton Project File Inspector Script with this example. It will extract information from the Ableton project "Project_Jeremy.als" that contains MIDI synths, Samples and their repository origin. 
+
+```sh
+PYTHONPATH=src python3 -m als_project_inspector inspect examples/Project_Jeremy.als --compact --output example_report.json --pretty
+```
+
+Then replace `examples/Project_Jeremy.als` with your own saved Ableton project
+path.
+
 ## Inspect One Saved Project
 
 ```sh
@@ -51,18 +63,6 @@ Write a shorter report that still keeps sample origin paths:
 ```sh
 als-inspect inspect "/path/to/Project.als" --compact --output project_summary.json --pretty
 ```
-
-## Try The Included Example
-
-This repository includes a small synthetic `.als` fixture for testing the
-extractor without sharing a private Ableton project.
-
-```sh
-PYTHONPATH=src python3 -m als_project_inspector inspect examples/example_project.als --compact --output example_report.json --pretty
-```
-
-Then replace `examples/example_project.als` with your own saved Ableton project
-path.
 
 ## Compare Two Saved Projects
 
