@@ -1,0 +1,58 @@
+{
+  "schema_version": "0.1.0",
+  "claim_type": "saved_ableton_project_compact_summary",
+  "proof_level": "directly_observed_from_saved_project_file",
+  "project_file": {
+    "path": "/Users/uzanj/Documents/Codex/2026-07-13/hi/outputs/als-project-inspector/examples/example_project.als",
+    "sha256": "9b176f99a986f9220d49df92bad1ec4b91b822ac026f1290c3f0fe8255b1021f",
+    "size_bytes": 657
+  },
+  "summary": {
+    "track_count": 2,
+    "clip_count": 2,
+    "clip_slot_count": 3,
+    "audio_reference_count": 2,
+    "file_reference_count": 4,
+    "midi_note_count": 2,
+    "automation_point_count": 0,
+    "bpm": 128.0,
+    "time_signature": {
+      "numerator": 3,
+      "denominator": 4
+    },
+    "loop_on": true,
+    "locator_count": 1
+  },
+  "tracks": [
+    {
+      "index": 0,
+      "name": "Drums",
+      "type": "AudioTrack",
+      "clip_count": 1,
+      "clip_slot_count": 2,
+      "midi_note_count": 0,
+      "device_count": 1,
+      "sample_origins": [
+        "Samples/Kick.wav",
+        "/example/audio-library/Drums/Kick.wav"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "Bass",
+      "type": "MidiTrack",
+      "clip_count": 1,
+      "clip_slot_count": 1,
+      "midi_note_count": 2,
+      "device_count": 0,
+      "sample_origins": []
+    }
+  ],
+  "limitations": [
+    "This is an extraction from saved Ableton project files on disk.",
+    "It does not prove live edit timing or user intent.",
+    "It does not prove final rendered audio causality.",
+    "It does not inspect hidden third-party plugin internals.",
+    "Ableton does not publish a stable .als schema, so fields may vary by Live version."
+  ]
+}
